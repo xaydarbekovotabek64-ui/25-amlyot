@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+div{
+    height: 500px;
+    width: 500px;
+    background-color: aqua;
+    margin: auto;
+    text-align: center;
+    padding-top: 30px;
+    margin-top: 150px;
+    box-shadow:8px 4px 5px 3px black ;
+}
